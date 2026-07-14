@@ -1,4 +1,4 @@
-# Thinkly Skill (v2)
+# Thinkly Skill
 
 Набор стандартов, базы знаний и готовых шаблонов проектирования для ИИ-агентов (Cursor, Claude, Gemini, Antigravity CLI).
 
