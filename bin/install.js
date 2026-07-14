@@ -4,10 +4,10 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 
-console.log('Installing Thinkly V2 Engineering Skill...');
+console.log('Installing Thinkly Engineering Skill...');
 
 const homedir = os.homedir();
-const targetDir = path.join(homedir, '.agents', 'skills', 'thinkly-v2');
+const targetDir = path.join(homedir, '.agents', 'skills', 'thinkly');
 
 function copyFolderSync(from, to) {
   if (!fs.existsSync(to)) {
@@ -43,7 +43,7 @@ try {
     }
   });
 
-  console.log('\nSuccess! Thinkly V2 Skill installed to:');
+  console.log('\nSuccess! Thinkly Skill installed to:');
   console.log(targetDir);
   console.log('Now your AI agent (Cursor, Claude, Gemini, Antigravity) will automatically load and apply Thinkly principles.');
 } catch (error) {
