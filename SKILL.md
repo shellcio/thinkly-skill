@@ -8,7 +8,7 @@ version: 3.0.0
 author: Thinkly
 ---
 
-# Thinkly V2 Engineering Skill
+# Thinkly Engineering Skill
 
 Ядро модульной системы разработки программного обеспечения.
 

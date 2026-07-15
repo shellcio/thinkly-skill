@@ -1,6 +1,6 @@
 {
   "name": "@shellcio/thinkly-skill",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Installer for Thinkly Engineering Skill for AI agents",
   "main": "bin/install.js",
   "bin": {
